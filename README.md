@@ -1,0 +1,1 @@
+# tehniska-apskate-modelis
